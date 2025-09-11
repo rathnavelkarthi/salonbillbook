@@ -1,0 +1,37 @@
+🖥️ SALONPRO DESKTOP BUILD INSTRUCTIONS
+========================================
+
+QUICK BUILD GUIDE:
+
+1. INSTALL RUST (One-time setup):
+   - Windows: Download from https://rustup.rs/
+   - Run the installer and follow instructions
+   - Restart your terminal/command prompt
+
+2. BUILD DESKTOP APP:
+   - Open terminal in your SalonPro project folder
+   - Run: npm run tauri:build
+   - Wait for build to complete (5-15 minutes first time)
+
+3. FIND YOUR EXECUTABLE:
+   - Windows: Look in src-tauri/target/release/salonpro.exe
+   - The installer will be in src-tauri/target/release/bundle/msi/
+
+4. DISTRIBUTE:
+   - Share the .exe file with your users
+   - No additional setup required for end users
+   - App will work completely offline
+
+FEATURES:
+✅ Tiny file size (3-8 MB vs 85+ MB for Electron)
+✅ Fast startup and performance  
+✅ Works completely offline
+✅ All SalonPro features included
+✅ Professional desktop application feel
+
+TROUBLESHOOTING:
+- If Rust install fails: Try using VS Code terminal as administrator
+- If build is slow: First build takes longer, subsequent builds are faster
+- If you need help: Check DESKTOP_BUILD_GUIDE.md for detailed instructions
+
+Your customers will be able to run SalonPro completely offline as a professional desktop application!
